@@ -1,14 +1,16 @@
 # Bening
 
+[![CI](https://github.com/webstriiix/bening/actions/workflows/ci.yml/badge.svg)](https://github.com/webstriiix/bening/actions/workflows/ci.yml)
+
 > **Donations you can see through.**
 
 *Bening* is Indonesian for "clear" or "transparent". Bening is a donation platform on Solana (devnet) where every donation is held in on-chain escrow and released milestone by milestone, directly to vendors, only after the organizer submits proof and a designated verifier approves it.
 
 | | |
 |---|---|
-| Live demo | `https://bening-roan.vercel.app/` |
-| Demo video | `https://youtu.be/wRqfLwSvop0?si=RO1nJOUd0Hp_YR78` |
-| Slides | `https://canva.link/9nidgtdetrv4nd9` |
+| Live demo | [bening-roan.vercel.app](https://bening-roan.vercel.app/) |
+| Demo video | [YouTube](https://youtu.be/wRqfLwSvop0) |
+| Slides | [Canva](https://canva.link/9nidgtdetrv4nd9) |
 | Program ID (devnet) | `3uemNohfUixociV872GGK1e4Dh2PRbPiNYT2SMgKXh5y` |
 
 Built for the Encode Club x Solana Foundation Hackathon 2026, track **Best Consumer App on Solana**.
@@ -103,7 +105,7 @@ Rust, Solana CLI, Anchor CLI, Node.js, and a Phantom or Solflare wallet set to *
 ### Clone
 
 ```bash
-git clone https://github.com/TODO-user/TODO-repo.git
+git clone https://github.com/webstriiix/bening.git
 cd bening
 ```
 
